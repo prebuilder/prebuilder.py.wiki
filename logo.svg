@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="44mm" height="44mm" version="1.1" viewBox="0 0 44 44" xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://creativecommons.org/ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+	<title>Prebuilder logo</title>
+	<metadata>
+		<rdf:RDF>
+			<cc:Work rdf:about="">
+				<dc:format>image/svg+xml</dc:format>
+				<dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+				<dc:title>Prebuilder logo</dc:title>
+				<dc:creator>
+					<cc:Agent>
+						<dc:title>KOLANICH</dc:title>
+					</cc:Agent>
+				</dc:creator>
+				<cc:license rdf:resource="https://creativecommons.org/publicdomain/zero/1.0/"/>
+			</cc:Work>
+			<cc:License rdf:about="https://creativecommons.org/publicdomain/zero/1.0/">
+				<cc:permits rdf:resource="https://creativecommons.org/ns#Reproduction"/>
+				<cc:permits rdf:resource="https://creativecommons.org/ns#Distribution"/>
+				<cc:permits rdf:resource="https://creativecommons.org/ns#DerivativeWorks"/>
+			</cc:License>
+		</rdf:RDF>
+	</metadata>
+	<g font-family="sans-serif" letter-spacing="0px" word-spacing="0px">
+		<text transform="scale(-.65355 -1.5301)" x="-8.7313557" y="-0.83485532" fill="#0000ff" font-size="16.194px" stroke-width=".40485" style="line-height:1.25" xml:space="preserve">
+			<tspan x="-8.7313557" y="-0.83485532" fill="#0000ff" stroke-width=".40485">r</tspan>
+		</text>
+		<text x="-0.68782997" y="19.064325" fill="#008000" font-size="12.506px" stroke-width=".31265" style="line-height:1.25" xml:space="preserve">
+			<tspan x="-0.68782997" y="19.064325" fill="#008000" stroke-width=".31265">e</tspan>
+		</text>
+		<text transform="scale(.94724 1.0557)" x="-0.90493059" y="30.040033" fill="#ffff00" font-size="20.663px" stroke-width=".51658" style="line-height:1.25" xml:space="preserve">
+			<tspan x="-0.90493059" y="30.040033" fill="#ffff00" stroke-width=".51658">B</tspan>
+		</text>
+		<text x="14.149462" y="65.373878" fill="#550000" font-size="14.704px" stroke-width=".36761" style="line-height:1.25" xml:space="preserve">
+			<tspan x="14.149462" y="43.374001" fill="#550000" stroke-width=".36761">u</tspan>
+		</text>
+		<text x="22.820221" y="42.065113" font-size="28.746px" stroke-width=".71864" style="line-height:1.25" xml:space="preserve">
+			<tspan x="19.820221" y="43.374001" stroke-width=".71864">il</tspan>
+		</text>
+		<text x="-2.3193684" y="8.7451305" font-size="10.486px" stroke-width=".26214" style="line-height:1.25" xml:space="preserve">
+			<tspan x="21.050631" y="13.690748" stroke-width=".26214">🤖</tspan>
+		</text>
+		<text transform="rotate(90)" x="7.2661185" y="27.324621" font-size="44.25px" stroke-width="1.1063" style="line-height:1.25" xml:space="preserve">
+			<tspan x="-4.2922502" y="-4.7126312" fill="#ff0000" stroke-width="1.1063">P</tspan>
+		</text>
+		<text x="29.752571" y="65.657272" fill="#550000" font-size="14.704px" stroke-width=".36761" style="line-height:1.25" xml:space="preserve">
+			<tspan x="32.752571" y="43.374001" fill="#550000" stroke-width=".36761">d</tspan>
+		</text>
+	</g>
+</svg>
